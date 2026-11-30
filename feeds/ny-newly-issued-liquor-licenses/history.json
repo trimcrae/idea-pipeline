@@ -466,5 +466,44 @@
     17
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 418,
+  "groups": [
+   [
+    "New York",
+    110
+   ],
+   [
+    "Queens",
+    47
+   ],
+   [
+    "Kings",
+    41
+   ],
+   [
+    "Suffolk",
+    32
+   ],
+   [
+    "Bronx",
+    23
+   ],
+   [
+    "Nassau",
+    16
+   ],
+   [
+    "Westchester",
+    12
+   ],
+   [
+    "Monroe",
+    11
+   ]
+  ]
  }
 ]

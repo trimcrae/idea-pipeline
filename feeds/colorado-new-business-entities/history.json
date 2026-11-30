@@ -466,5 +466,44 @@
     63
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 2896,
+  "groups": [
+   [
+    "Denver",
+    726
+   ],
+   [
+    "Colorado Springs",
+    196
+   ],
+   [
+    "Aurora",
+    170
+   ],
+   [
+    "DENVER",
+    139
+   ],
+   [
+    "Boulder",
+    71
+   ],
+   [
+    "Littleton",
+    61
+   ],
+   [
+    "Fort Collins",
+    54
+   ],
+   [
+    "Lakewood",
+    48
+   ]
+  ]
  }
 ]

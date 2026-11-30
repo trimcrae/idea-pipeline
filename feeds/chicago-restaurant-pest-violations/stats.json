@@ -1,8 +1,8 @@
 {
  "id": "chicago-restaurant-pest-violations",
- "week_start": "2026-11-16",
- "week_end": "2026-11-22",
- "rows": 20,
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "rows": 27,
  "columns": [
   "license",
   "establishment",
@@ -20,30 +20,26 @@
  "groups": [
   [
    "Restaurant",
-   11
+   20
   ],
   [
    "Grocery Store",
-   4
+   3
   ],
   [
    "Children's Services Facility",
    2
   ],
   [
-   "Daycare Above and Under 2 Years",
+   "Bakery",
    1
   ],
   [
-   "School",
-   1
-  ],
-  [
-   "Wholesale",
+   "Liquor",
    1
   ]
  ],
- "generated_at": "2026-11-23T18:22:35+00:00",
- "sample_rows": 20,
+ "generated_at": "2026-11-30T19:27:41+00:00",
+ "sample_rows": 25,
  "published": false
 }

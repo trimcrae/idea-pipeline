@@ -1,8 +1,8 @@
 {
  "id": "chicago-new-business-licenses",
- "week_start": "2026-11-16",
- "week_end": "2026-11-22",
- "rows": 133,
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "rows": 108,
  "columns": [
   "license_id",
   "license_start",
@@ -21,55 +21,51 @@
  "group_by": "license_type",
  "groups": [
   [
-   "Limited Business License",
-   34
+   "Regulated Business License",
+   31
   ],
   [
    "Retail Food Establishment",
-   29
+   18
   ],
   [
-   "Pop-Up Retail User",
-   20
+   "Limited Business License",
+   15
   ],
   [
-   "Regulated Business License",
-   10
-  ],
-  [
-   "Consumption on Premises - Incidental Activity",
+   "Pharmaceutical Representative",
    6
   ],
   [
    "Peddler License",
-   6
-  ],
-  [
-   "Shared Kitchen User (Long Term)",
-   6
-  ],
-  [
-   "Pharmaceutical Representative",
    5
   ],
   [
-   "Commercial Garage",
+   "Motor Vehicle Services License",
+   4
+  ],
+  [
+   "Pop-Up Retail User",
+   4
+  ],
+  [
+   "Shared Kitchen User (Long Term)",
+   4
+  ],
+  [
+   "Video Gaming Location",
+   4
+  ],
+  [
+   "Children's Services Facility License",
    3
   ],
   [
-   "Tobacco",
+   "Consumption on Premises - Incidental Activity",
    3
   ],
   [
-   "Manufacturing Establishments",
-   2
-  ],
-  [
-   "Mobile Food License",
-   2
-  ],
-  [
-   "Special Event Food",
+   "Shared Housing Unit Operator",
    2
   ],
   [
@@ -79,9 +75,13 @@
   [
    "Outdoor Patio",
    1
+  ],
+  [
+   "Package Goods",
+   1
   ]
  ],
- "generated_at": "2026-11-23T18:22:55+00:00",
+ "generated_at": "2026-11-30T19:28:04+00:00",
  "sample_rows": 25,
  "published": false
 }

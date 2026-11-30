@@ -294,5 +294,32 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 37,
+  "groups": [
+   [
+    "Manhattan",
+    15
+   ],
+   [
+    "Queens",
+    12
+   ],
+   [
+    "Brooklyn",
+    7
+   ],
+   [
+    "Staten Island",
+    2
+   ],
+   [
+    "Bronx",
+    1
+   ]
+  ]
  }
 ]

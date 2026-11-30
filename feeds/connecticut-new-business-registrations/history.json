@@ -330,5 +330,36 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 674,
+  "groups": [
+   [
+    "LLC",
+    607
+   ],
+   [
+    "Stock",
+    45
+   ],
+   [
+    "Non-Stock",
+    18
+   ],
+   [
+    "Limited Partnership",
+    2
+   ],
+   [
+    "LLP",
+    1
+   ],
+   [
+    "Statutory Trust",
+    1
+   ]
+  ]
  }
 ]

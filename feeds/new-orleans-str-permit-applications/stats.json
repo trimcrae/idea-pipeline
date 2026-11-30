@@ -1,8 +1,8 @@
 {
  "id": "new-orleans-str-permit-applications",
- "week_start": "2026-11-16",
- "week_end": "2026-11-22",
- "rows": 40,
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "rows": 20,
  "columns": [
   "reference",
   "applied",
@@ -18,10 +18,10 @@
  "groups": [
   [
    "Short Term Rental Commercial Owner",
-   40
+   20
   ]
  ],
- "generated_at": "2026-11-23T18:23:20+00:00",
- "sample_rows": 25,
+ "generated_at": "2026-11-30T19:28:42+00:00",
+ "sample_rows": 20,
  "published": false
 }

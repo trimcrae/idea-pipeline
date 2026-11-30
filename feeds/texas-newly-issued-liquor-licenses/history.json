@@ -466,5 +466,44 @@
     7
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 86,
+  "groups": [
+   [
+    "Harris",
+    12
+   ],
+   [
+    "Travis",
+    9
+   ],
+   [
+    "Dallas",
+    7
+   ],
+   [
+    "Bexar",
+    5
+   ],
+   [
+    "Denton",
+    4
+   ],
+   [
+    "Tarrant",
+    4
+   ],
+   [
+    "Victoria",
+    4
+   ],
+   [
+    "Collin",
+    3
+   ]
+  ]
  }
 ]

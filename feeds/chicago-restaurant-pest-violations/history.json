@@ -334,5 +334,32 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 27,
+  "groups": [
+   [
+    "Restaurant",
+    20
+   ],
+   [
+    "Grocery Store",
+    3
+   ],
+   [
+    "Children's Services Facility",
+    2
+   ],
+   [
+    "Bakery",
+    1
+   ],
+   [
+    "Liquor",
+    1
+   ]
+  ]
  }
 ]

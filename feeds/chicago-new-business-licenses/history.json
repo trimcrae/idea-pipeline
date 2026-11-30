@@ -466,5 +466,44 @@
     5
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "rows": 108,
+  "groups": [
+   [
+    "Regulated Business License",
+    31
+   ],
+   [
+    "Retail Food Establishment",
+    18
+   ],
+   [
+    "Limited Business License",
+    15
+   ],
+   [
+    "Pharmaceutical Representative",
+    6
+   ],
+   [
+    "Peddler License",
+    5
+   ],
+   [
+    "Motor Vehicle Services License",
+    4
+   ],
+   [
+    "Pop-Up Retail User",
+    4
+   ],
+   [
+    "Shared Kitchen User (Long Term)",
+    4
+   ]
+  ]
  }
 ]
