@@ -1,8 +1,8 @@
 {
  "id": "nyc-new-restaurants",
- "week_start": "2026-11-23",
- "week_end": "2026-11-29",
- "rows": 37,
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "rows": 52,
  "columns": [
   "camis",
   "restaurant",
@@ -20,26 +20,26 @@
  "groups": [
   [
    "Manhattan",
-   15
-  ],
-  [
-   "Queens",
-   12
+   24
   ],
   [
    "Brooklyn",
-   7
-  ],
-  [
-   "Staten Island",
-   2
+   11
   ],
   [
    "Bronx",
+   8
+  ],
+  [
+   "Queens",
+   8
+  ],
+  [
+   "Staten Island",
    1
   ]
  ],
- "generated_at": "2026-11-30T19:27:32+00:00",
+ "generated_at": "2026-12-07T19:50:12+00:00",
  "sample_rows": 25,
  "published": false
 }

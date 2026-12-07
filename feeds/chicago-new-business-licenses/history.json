@@ -505,5 +505,44 @@
     4
    ]
   ]
+ },
+ {
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "rows": 116,
+  "groups": [
+   [
+    "Limited Business License",
+    27
+   ],
+   [
+    "Regulated Business License",
+    21
+   ],
+   [
+    "Retail Food Establishment",
+    15
+   ],
+   [
+    "Peddler License",
+    7
+   ],
+   [
+    "Pharmaceutical Representative",
+    5
+   ],
+   [
+    "Consumption on Premises - Incidental Activity",
+    4
+   ],
+   [
+    "Filling Station",
+    4
+   ],
+   [
+    "Pop-Up Retail User",
+    4
+   ]
+  ]
  }
 ]

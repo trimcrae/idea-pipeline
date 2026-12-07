@@ -1,8 +1,8 @@
 {
  "id": "colorado-new-business-entities",
- "week_start": "2026-11-23",
- "week_end": "2026-11-29",
- "rows": 2896,
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "rows": 3816,
  "columns": [
   "entity_id",
   "name",
@@ -22,66 +22,66 @@
  "groups": [
   [
    "Denver",
-   726
+   931
   ],
   [
    "Colorado Springs",
-   196
+   257
   ],
   [
    "Aurora",
-   170
+   174
   ],
   [
    "DENVER",
-   139
+   142
   ],
   [
    "Boulder",
-   71
-  ],
-  [
-   "Littleton",
-   61
+   95
   ],
   [
    "Fort Collins",
-   54
-  ],
-  [
-   "Lakewood",
-   48
+   74
   ],
   [
    "Centennial",
-   36
+   72
   ],
   [
-   "Arvada",
-   34
-  ],
-  [
-   "Englewood",
-   34
+   "Littleton",
+   65
   ],
   [
    "Parker",
-   34
+   61
   ],
   [
-   "Greeley",
-   33
+   "Thornton",
+   58
+  ],
+  [
+   "Lakewood",
+   56
+  ],
+  [
+   "Longmont",
+   53
+  ],
+  [
+   "Englewood",
+   50
   ],
   [
    "Loveland",
-   33
+   47
   ],
   [
-   "Grand Junction",
-   29
+   "Castle Rock",
+   45
   ]
  ],
- "generated_at": "2026-11-30T19:28:18+00:00",
+ "generated_at": "2026-12-07T19:50:47+00:00",
  "sample_rows": 25,
  "published": false
 }

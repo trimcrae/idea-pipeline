@@ -1,8 +1,8 @@
 {
  "id": "ny-newly-issued-liquor-licenses",
- "week_start": "2026-11-23",
- "week_end": "2026-11-29",
- "rows": 418,
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "rows": 534,
  "columns": [
   "license_id",
   "issued",
@@ -20,66 +20,66 @@
  "groups": [
   [
    "New York",
-   110
+   107
   ],
   [
    "Queens",
-   47
+   62
   ],
   [
    "Kings",
-   41
-  ],
-  [
-   "Suffolk",
-   32
-  ],
-  [
-   "Bronx",
-   23
+   57
   ],
   [
    "Nassau",
-   16
+   31
+  ],
+  [
+   "Suffolk",
+   27
   ],
   [
    "Westchester",
-   12
+   27
   ],
   [
-   "Monroe",
-   11
+   "Bronx",
+   22
   ],
   [
    "Erie",
-   9
-  ],
-  [
-   "Ulster",
-   8
-  ],
-  [
-   "Onondaga",
-   7
-  ],
-  [
-   "Orange",
-   7
+   18
   ],
   [
    "Dutchess",
-   6
+   16
   ],
   [
-   "Rockland",
-   6
+   "Albany",
+   11
   ],
   [
-   "Chautauqua",
+   "Onondaga",
+   11
+  ],
+  [
+   "Orange",
+   11
+  ],
+  [
+   "Monroe",
+   9
+  ],
+  [
+   "Oneida",
+   8
+  ],
+  [
+   "Broome",
    5
   ]
  ],
- "generated_at": "2026-11-30T19:27:58+00:00",
+ "generated_at": "2026-12-07T19:50:25+00:00",
  "sample_rows": 25,
  "published": false
 }
