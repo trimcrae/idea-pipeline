@@ -1,0 +1,93 @@
+{
+ "id": "ny-new-liquor-license-applications",
+ "title": "New liquor license applications filed in New York this week",
+ "columns": [
+  "application_id",
+  "received",
+  "status",
+  "license_class",
+  "legal_name",
+  "trade_name",
+  "premises_address",
+  "city",
+  "zip",
+  "county"
+ ],
+ "generated_at": "2026-12-07T19:50:19+00:00",
+ "encrypted": false,
+ "latest": "2026-12-06.csv",
+ "weeks": [
+  {
+   "week_start": "2026-10-12",
+   "week_end": "2026-10-18",
+   "file": "2026-10-18.csv",
+   "rows": 89,
+   "bytes": 11458,
+   "encrypted": false,
+   "sha256": "1bd3ef9a55c542077ac7ced2d57432866ac85f2e9cc33be395ef1edac409404b"
+  },
+  {
+   "week_start": "2026-10-19",
+   "week_end": "2026-10-25",
+   "file": "2026-10-25.csv",
+   "rows": 135,
+   "bytes": 17908,
+   "encrypted": false,
+   "sha256": "b18bc0ff877b22a2301064ced4085e82d7e4db5909fac9016c87e47f75164101"
+  },
+  {
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "file": "2026-11-01.csv",
+   "rows": 110,
+   "bytes": 14629,
+   "encrypted": false,
+   "sha256": "e4e313835f89ddb2805bf00588bf429428fe707249e39189a8afec2a27fb9e45"
+  },
+  {
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "file": "2026-11-08.csv",
+   "rows": 148,
+   "bytes": 19950,
+   "encrypted": false,
+   "sha256": "8db254536393e18bc3b35844c0b98e6f751f92e3ce40b2d1389080dd7bcef3e1"
+  },
+  {
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "file": "2026-11-15.csv",
+   "rows": 134,
+   "bytes": 17891,
+   "encrypted": false,
+   "sha256": "6fca0a1a96d2c64ad4de4485753278c40cb31bed314e6733703dfc8b0ca5dd25"
+  },
+  {
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "file": "2026-11-22.csv",
+   "rows": 178,
+   "bytes": 24129,
+   "encrypted": false,
+   "sha256": "0bda04a987694ece2d072befa69bec1c2c54922644211294ec43ce83bea2f8f3"
+  },
+  {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "file": "2026-11-29.csv",
+   "rows": 103,
+   "bytes": 13577,
+   "encrypted": false,
+   "sha256": "8f8c223b083bf2b7b228addc5f1ec503ac53c477577415e1b88887876fc85e77"
+  },
+  {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "file": "2026-12-06.csv",
+   "rows": 69,
+   "bytes": 9284,
+   "encrypted": false,
+   "sha256": "71160288eccf1a3e16b5406949de9ebc09a4bfa92f9fec6eb10e96a6e4160140"
+  }
+ ]
+}
