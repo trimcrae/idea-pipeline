@@ -544,5 +544,44 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 68,
+  "groups": [
+   [
+    "New York",
+    15
+   ],
+   [
+    "Queens",
+    9
+   ],
+   [
+    "Kings",
+    8
+   ],
+   [
+    "Nassau",
+    6
+   ],
+   [
+    "Suffolk",
+    5
+   ],
+   [
+    "Monroe",
+    4
+   ],
+   [
+    "Onondaga",
+    3
+   ],
+   [
+    "Orange",
+    3
+   ]
+  ]
  }
 ]

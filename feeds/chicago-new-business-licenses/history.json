@@ -544,5 +544,44 @@
     4
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 105,
+  "groups": [
+   [
+    "Limited Business License",
+    30
+   ],
+   [
+    "Retail Food Establishment",
+    19
+   ],
+   [
+    "Pop-Up Retail User",
+    10
+   ],
+   [
+    "Regulated Business License",
+    9
+   ],
+   [
+    "Video Gaming Location",
+    6
+   ],
+   [
+    "Pharmaceutical Representative",
+    4
+   ],
+   [
+    "Commercial Garage",
+    3
+   ],
+   [
+    "Shared Kitchen User (Long Term)",
+    3
+   ]
+  ]
  }
 ]

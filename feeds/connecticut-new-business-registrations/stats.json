@@ -1,8 +1,8 @@
 {
  "id": "connecticut-new-business-registrations",
- "week_start": "2026-11-30",
- "week_end": "2026-12-06",
- "rows": 1098,
+ "week_start": "2026-12-08",
+ "week_end": "2026-12-14",
+ "rows": 736,
  "columns": [
   "account_number",
   "name",
@@ -22,30 +22,34 @@
  "groups": [
   [
    "LLC",
-   983
+   654
   ],
   [
    "Stock",
-   64
+   54
   ],
   [
    "Non-Stock",
-   39
+   23
   ],
   [
    "Limited Partnership",
-   8
+   2
+  ],
+  [
+   "General Partnerships",
+   1
   ],
   [
    "LLP",
-   3
+   1
   ],
   [
    "Religious",
    1
   ]
  ],
- "generated_at": "2026-12-07T19:50:41+00:00",
+ "generated_at": "2026-12-15T02:03:30+00:00",
  "sample_rows": 25,
  "published": false
 }

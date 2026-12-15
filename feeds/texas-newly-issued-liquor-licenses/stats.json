@@ -1,8 +1,8 @@
 {
  "id": "texas-newly-issued-liquor-licenses",
- "week_start": "2026-11-30",
- "week_end": "2026-12-06",
- "rows": 188,
+ "week_start": "2026-12-08",
+ "week_end": "2026-12-14",
+ "rows": 80,
  "columns": [
   "license_id",
   "issued",
@@ -20,67 +20,67 @@
  "group_by": "county",
  "groups": [
   [
-   "Harris",
-   27
-  ],
-  [
-   "Tarrant",
-   16
-  ],
-  [
-   "Dallas",
-   15
-  ],
-  [
-   "Travis",
-   12
-  ],
-  [
-   "Hidalgo",
+   "(blank)",
    10
   ],
   [
-   "(blank)",
+   "Harris",
+   9
+  ],
+  [
+   "Tarrant",
    7
   ],
   [
    "Bexar",
-   6
+   4
+  ],
+  [
+   "Dallas",
+   4
   ],
   [
    "Collin",
-   5
+   3
   ],
   [
    "Denton",
-   5
+   3
   ],
   [
    "El Paso",
-   5
-  ],
-  [
-   "Galveston",
-   4
-  ],
-  [
-   "Williamson",
-   4
-  ],
-  [
-   "Fort Bend",
    3
   ],
   [
-   "Hardin",
+   "Montgomery",
    3
   ],
   [
-   "Jefferson",
+   "Travis",
    3
+  ],
+  [
+   "Gillespie",
+   2
+  ],
+  [
+   "Hidalgo",
+   2
+  ],
+  [
+   "Kleberg",
+   2
+  ],
+  [
+   "Montague",
+   2
+  ],
+  [
+   "Anderson",
+   1
   ]
  ],
- "generated_at": "2026-12-07T19:50:32+00:00",
+ "generated_at": "2026-12-15T02:03:20+00:00",
  "sample_rows": 25,
  "published": false
 }

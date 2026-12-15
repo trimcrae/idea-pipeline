@@ -392,5 +392,40 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 736,
+  "groups": [
+   [
+    "LLC",
+    654
+   ],
+   [
+    "Stock",
+    54
+   ],
+   [
+    "Non-Stock",
+    23
+   ],
+   [
+    "Limited Partnership",
+    2
+   ],
+   [
+    "General Partnerships",
+    1
+   ],
+   [
+    "LLP",
+    1
+   ],
+   [
+    "Religious",
+    1
+   ]
+  ]
  }
 ]

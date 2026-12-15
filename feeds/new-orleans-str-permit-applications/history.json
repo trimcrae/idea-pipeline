@@ -160,5 +160,20 @@
     35
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 19,
+  "groups": [
+   [
+    "Short Term Rental Commercial Owner",
+    18
+   ],
+   [
+    "Non-Commercial Short Term Rental",
+    1
+   ]
+  ]
  }
 ]

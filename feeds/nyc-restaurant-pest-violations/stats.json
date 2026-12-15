@@ -1,8 +1,8 @@
 {
  "id": "nyc-restaurant-pest-violations",
- "week_start": "2026-11-30",
- "week_end": "2026-12-06",
- "rows": 100,
+ "week_start": "2026-12-08",
+ "week_end": "2026-12-14",
+ "rows": 124,
  "columns": [
   "camis",
   "restaurant",
@@ -24,27 +24,27 @@
  "group_by": "borough",
  "groups": [
   [
-   "Manhattan",
-   37
+   "Queens",
+   44
   ],
   [
-   "Queens",
-   30
+   "Manhattan",
+   40
   ],
   [
    "Brooklyn",
-   18
+   26
   ],
   [
    "Bronx",
-   13
+   12
   ],
   [
    "Staten Island",
    2
   ]
  ],
- "generated_at": "2026-12-07T19:50:10+00:00",
+ "generated_at": "2026-12-15T02:02:57+00:00",
  "sample_rows": 25,
  "published": false
 }

@@ -396,5 +396,28 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 21,
+  "groups": [
+   [
+    "Restaurant",
+    17
+   ],
+   [
+    "Children's Services Facility",
+    2
+   ],
+   [
+    "Grocery Store",
+    1
+   ],
+   [
+    "Liquor",
+    1
+   ]
+  ]
  }
 ]

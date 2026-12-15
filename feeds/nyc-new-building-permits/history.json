@@ -364,5 +364,32 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 1429,
+  "groups": [
+   [
+    "Manhattan",
+    533
+   ],
+   [
+    "Brooklyn",
+    371
+   ],
+   [
+    "Queens",
+    306
+   ],
+   [
+    "Bronx",
+    142
+   ],
+   [
+    "Staten Island",
+    77
+   ]
+  ]
  }
 ]

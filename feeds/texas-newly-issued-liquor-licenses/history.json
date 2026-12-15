@@ -544,5 +544,44 @@
     5
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-14",
+  "rows": 80,
+  "groups": [
+   [
+    "(blank)",
+    10
+   ],
+   [
+    "Harris",
+    9
+   ],
+   [
+    "Tarrant",
+    7
+   ],
+   [
+    "Bexar",
+    4
+   ],
+   [
+    "Dallas",
+    4
+   ],
+   [
+    "Collin",
+    3
+   ],
+   [
+    "Denton",
+    3
+   ],
+   [
+    "El Paso",
+    3
+   ]
+  ]
  }
 ]
