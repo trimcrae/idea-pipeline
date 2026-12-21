@@ -1,8 +1,8 @@
 {
  "id": "nyc-new-building-permits",
- "week_start": "2026-12-08",
- "week_end": "2026-12-14",
- "rows": 1429,
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "rows": 1846,
  "columns": [
   "permit",
   "job_filing",
@@ -29,26 +29,26 @@
  "groups": [
   [
    "Manhattan",
-   533
+   696
   ],
   [
    "Brooklyn",
-   371
+   488
   ],
   [
    "Queens",
-   306
+   354
   ],
   [
    "Bronx",
-   142
+   211
   ],
   [
    "Staten Island",
-   77
+   97
   ]
  ],
- "generated_at": "2026-12-15T02:03:35+00:00",
+ "generated_at": "2026-12-21T15:40:45+00:00",
  "sample_rows": 25,
  "published": false
 }

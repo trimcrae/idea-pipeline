@@ -583,5 +583,44 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "rows": 121,
+  "groups": [
+   [
+    "Harris",
+    17
+   ],
+   [
+    "(blank)",
+    12
+   ],
+   [
+    "Bexar",
+    10
+   ],
+   [
+    "Denton",
+    5
+   ],
+   [
+    "Hidalgo",
+    5
+   ],
+   [
+    "Tarrant",
+    5
+   ],
+   [
+    "Travis",
+    5
+   ],
+   [
+    "Brazoria",
+    3
+   ]
+  ]
  }
 ]

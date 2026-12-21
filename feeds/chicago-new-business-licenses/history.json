@@ -583,5 +583,44 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "rows": 145,
+  "groups": [
+   [
+    "Limited Business License",
+    43
+   ],
+   [
+    "Retail Food Establishment",
+    20
+   ],
+   [
+    "Regulated Business License",
+    13
+   ],
+   [
+    "Towing - Tow Truck",
+    11
+   ],
+   [
+    "Pop-Up Retail User",
+    10
+   ],
+   [
+    "Shared Kitchen User (Long Term)",
+    8
+   ],
+   [
+    "Consumption on Premises - Incidental Activity",
+    7
+   ],
+   [
+    "Peddler License",
+    5
+   ]
+  ]
  }
 ]

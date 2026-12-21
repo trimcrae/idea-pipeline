@@ -583,5 +583,44 @@
     48
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "rows": 3517,
+  "groups": [
+   [
+    "Denver",
+    899
+   ],
+   [
+    "Colorado Springs",
+    205
+   ],
+   [
+    "Aurora",
+    197
+   ],
+   [
+    "DENVER",
+    114
+   ],
+   [
+    "Boulder",
+    87
+   ],
+   [
+    "Fort Collins",
+    85
+   ],
+   [
+    "Lakewood",
+    72
+   ],
+   [
+    "Arvada",
+    59
+   ]
+  ]
  }
 ]

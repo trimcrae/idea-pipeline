@@ -419,5 +419,44 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "rows": 28,
+  "groups": [
+   [
+    "Children's Services Facility",
+    9
+   ],
+   [
+    "Restaurant",
+    8
+   ],
+   [
+    "Long Term Care",
+    3
+   ],
+   [
+    "Grocery Store",
+    2
+   ],
+   [
+    "Mobile Food Preparer",
+    2
+   ],
+   [
+    "DAYCARE",
+    1
+   ],
+   [
+    "Daycare Above and Under 2 Years",
+    1
+   ],
+   [
+    "Liquor",
+    1
+   ]
+  ]
  }
 ]

@@ -583,5 +583,44 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "rows": 38,
+  "groups": [
+   [
+    "New York",
+    12
+   ],
+   [
+    "Kings",
+    5
+   ],
+   [
+    "Queens",
+    4
+   ],
+   [
+    "Nassau",
+    3
+   ],
+   [
+    "Suffolk",
+    2
+   ],
+   [
+    "Albany",
+    1
+   ],
+   [
+    "Chautauqua",
+    1
+   ],
+   [
+    "Dutchess",
+    1
+   ]
+  ]
  }
 ]
