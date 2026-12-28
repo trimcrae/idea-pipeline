@@ -1,8 +1,8 @@
 {
  "id": "chicago-new-business-licenses",
- "week_start": "2026-12-14",
- "week_end": "2026-12-20",
- "rows": 145,
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "rows": 76,
  "columns": [
   "license_id",
   "license_start",
@@ -22,66 +22,66 @@
  "groups": [
   [
    "Limited Business License",
-   43
-  ],
-  [
-   "Retail Food Establishment",
-   20
+   17
   ],
   [
    "Regulated Business License",
-   13
+   15
   ],
   [
-   "Towing - Tow Truck",
-   11
-  ],
-  [
-   "Pop-Up Retail User",
-   10
-  ],
-  [
-   "Shared Kitchen User (Long Term)",
-   8
-  ],
-  [
-   "Consumption on Premises - Incidental Activity",
-   7
+   "Retail Food Establishment",
+   14
   ],
   [
    "Peddler License",
    5
   ],
   [
+   "Tobacco",
+   5
+  ],
+  [
+   "Children's Services Facility License",
+   4
+  ],
+  [
    "Pharmaceutical Representative",
    4
   ],
   [
-   "Children's Services Facility License",
-   3
-  ],
-  [
-   "Outdoor Patio",
-   3
-  ],
-  [
-   "Tobacco",
-   3
-  ],
-  [
-   "Commercial Garage",
+   "Pop-Up Retail User",
    2
   ],
   [
-   "Public Place of Amusement",
+   "Raffles",
+   2
+  ],
+  [
+   "Shared Kitchen User (Long Term)",
    2
   ],
   [
    "Animal Care License",
    1
+  ],
+  [
+   "Commercial Garage",
+   1
+  ],
+  [
+   "Consumption on Premises - Incidental Activity",
+   1
+  ],
+  [
+   "Filling Station",
+   1
+  ],
+  [
+   "Outdoor Patio",
+   1
   ]
  ],
- "generated_at": "2026-12-21T15:40:36+00:00",
+ "generated_at": "2026-12-28T16:53:36+00:00",
  "sample_rows": 25,
  "published": false
 }

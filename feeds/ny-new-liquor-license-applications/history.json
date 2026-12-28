@@ -622,5 +622,44 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "rows": 17,
+  "groups": [
+   [
+    "Kings",
+    8
+   ],
+   [
+    "New York",
+    3
+   ],
+   [
+    "Madison",
+    1
+   ],
+   [
+    "Onondaga",
+    1
+   ],
+   [
+    "Orange",
+    1
+   ],
+   [
+    "Queens",
+    1
+   ],
+   [
+    "Suffolk",
+    1
+   ],
+   [
+    "Westchester",
+    1
+   ]
+  ]
  }
 ]

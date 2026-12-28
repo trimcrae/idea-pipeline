@@ -1,8 +1,8 @@
 {
  "id": "ny-new-liquor-license-applications",
- "week_start": "2026-12-14",
- "week_end": "2026-12-20",
- "rows": 38,
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "rows": 17,
  "columns": [
   "application_id",
   "received",
@@ -18,55 +18,19 @@
  "group_by": "county",
  "groups": [
   [
-   "New York",
-   12
-  ],
-  [
    "Kings",
-   5
+   8
   ],
   [
-   "Queens",
-   4
-  ],
-  [
-   "Nassau",
+   "New York",
    3
   ],
   [
-   "Suffolk",
-   2
-  ],
-  [
-   "Albany",
+   "Madison",
    1
   ],
   [
-   "Chautauqua",
-   1
-  ],
-  [
-   "Dutchess",
-   1
-  ],
-  [
-   "Fulton",
-   1
-  ],
-  [
-   "Livingston",
-   1
-  ],
-  [
-   "Monroe",
-   1
-  ],
-  [
-   "Montgomery",
-   1
-  ],
-  [
-   "Oneida",
+   "Onondaga",
    1
   ],
   [
@@ -74,11 +38,19 @@
    1
   ],
   [
-   "Orleans",
+   "Queens",
+   1
+  ],
+  [
+   "Suffolk",
+   1
+  ],
+  [
+   "Westchester",
    1
   ]
  ],
- "generated_at": "2026-12-21T15:40:29+00:00",
- "sample_rows": 25,
+ "generated_at": "2026-12-28T16:53:30+00:00",
+ "sample_rows": 17,
  "published": false
 }

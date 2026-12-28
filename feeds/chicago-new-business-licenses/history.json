@@ -622,5 +622,44 @@
     5
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "rows": 76,
+  "groups": [
+   [
+    "Limited Business License",
+    17
+   ],
+   [
+    "Regulated Business License",
+    15
+   ],
+   [
+    "Retail Food Establishment",
+    14
+   ],
+   [
+    "Peddler License",
+    5
+   ],
+   [
+    "Tobacco",
+    5
+   ],
+   [
+    "Children's Services Facility License",
+    4
+   ],
+   [
+    "Pharmaceutical Representative",
+    4
+   ],
+   [
+    "Pop-Up Retail User",
+    2
+   ]
+  ]
  }
 ]

@@ -1,8 +1,8 @@
 {
  "id": "new-york-new-business-entities",
- "week_start": "2026-12-14",
- "week_end": "2026-12-20",
- "rows": 4817,
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "rows": 3569,
  "columns": [
   "dos_id",
   "name",
@@ -21,66 +21,66 @@
  "groups": [
   [
    "Albany",
-   730
+   630
   ],
   [
    "Kings",
-   717
+   566
   ],
   [
    "New York",
-   575
+   425
   ],
   [
    "Queens",
-   471
+   315
   ],
   [
    "Nassau",
-   414
+   314
   ],
   [
    "Suffolk",
-   344
-  ],
-  [
-   "Westchester",
-   195
+   216
   ],
   [
    "Rockland",
-   176
+   143
+  ],
+  [
+   "Westchester",
+   143
   ],
   [
    "Bronx",
-   157
-  ],
-  [
-   "Erie",
-   156
+   132
   ],
   [
    "Orange",
-   119
+   107
+  ],
+  [
+   "Erie",
+   82
   ],
   [
    "Monroe",
-   104
+   60
   ],
   [
    "Richmond",
-   98
-  ],
-  [
-   "Dutchess",
-   54
+   58
   ],
   [
    "Onondaga",
-   51
+   45
+  ],
+  [
+   "Dutchess",
+   37
   ]
  ],
- "generated_at": "2026-12-21T15:40:40+00:00",
+ "generated_at": "2026-12-28T16:53:40+00:00",
  "sample_rows": 25,
  "published": false
 }

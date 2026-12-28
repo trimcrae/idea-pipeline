@@ -622,5 +622,44 @@
     176
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "rows": 3569,
+  "groups": [
+   [
+    "Albany",
+    630
+   ],
+   [
+    "Kings",
+    566
+   ],
+   [
+    "New York",
+    425
+   ],
+   [
+    "Queens",
+    315
+   ],
+   [
+    "Nassau",
+    314
+   ],
+   [
+    "Suffolk",
+    216
+   ],
+   [
+    "Rockland",
+    143
+   ],
+   [
+    "Westchester",
+    143
+   ]
+  ]
  }
 ]

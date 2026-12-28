@@ -458,5 +458,32 @@
     1
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "rows": 645,
+  "groups": [
+   [
+    "LLC",
+    558
+   ],
+   [
+    "Stock",
+    62
+   ],
+   [
+    "Non-Stock",
+    21
+   ],
+   [
+    "Limited Partnership",
+    3
+   ],
+   [
+    "LLP",
+    1
+   ]
+  ]
  }
 ]

@@ -622,5 +622,44 @@
     3
    ]
   ]
+ },
+ {
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "rows": 85,
+  "groups": [
+   [
+    "Harris",
+    15
+   ],
+   [
+    "Dallas",
+    5
+   ],
+   [
+    "Hidalgo",
+    4
+   ],
+   [
+    "Montgomery",
+    4
+   ],
+   [
+    "Tarrant",
+    4
+   ],
+   [
+    "Austin",
+    3
+   ],
+   [
+    "Denton",
+    3
+   ],
+   [
+    "Bell",
+    2
+   ]
+  ]
  }
 ]
