@@ -1,0 +1,100 @@
+{
+ "id": "us-new-trucking-carriers",
+ "title": "New trucking companies registered with FMCSA this week",
+ "columns": [
+  "usdot",
+  "legal_name",
+  "dba_name",
+  "registered",
+  "status",
+  "operation",
+  "class",
+  "street",
+  "city",
+  "state",
+  "zip",
+  "phone",
+  "email",
+  "power_units",
+  "drivers",
+  "entity_type",
+  "mcs150_date"
+ ],
+ "generated_at": "2026-12-21T15:40:21+00:00",
+ "encrypted": false,
+ "latest": "2026-12-20.csv",
+ "weeks": [
+  {
+   "week_start": "2026-10-26",
+   "week_end": "2026-11-01",
+   "file": "2026-11-01.csv",
+   "rows": 2358,
+   "bytes": 369495,
+   "encrypted": false,
+   "sha256": "1ab95885e47d61926ff8ed586f5bebed9a432b65cfdbce0904676cb3bc3ed670"
+  },
+  {
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "file": "2026-11-08.csv",
+   "rows": 2217,
+   "bytes": 348485,
+   "encrypted": false,
+   "sha256": "286abf4fe9c7929267c988e750ea9506beb61f8ab471989669dc49e34316bec9"
+  },
+  {
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "file": "2026-11-15.csv",
+   "rows": 2418,
+   "bytes": 381223,
+   "encrypted": false,
+   "sha256": "5e65ef877e83730000f50e820c3dd1c2a489ea8c4a36626fe43318225bbe8465"
+  },
+  {
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "file": "2026-11-22.csv",
+   "rows": 1341,
+   "bytes": 213049,
+   "encrypted": false,
+   "sha256": "487faac96fdeb941a37d79e5be457d8e8b7faaeaed2b50c7d69014b2ca969074"
+  },
+  {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "file": "2026-11-29.csv",
+   "rows": 1586,
+   "bytes": 249227,
+   "encrypted": false,
+   "sha256": "978450e75bbb335a5ccce9535de540e4ada2d253d25f94386ae32ff97fb1fb42"
+  },
+  {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "file": "2026-12-06.csv",
+   "rows": 2635,
+   "bytes": 415257,
+   "encrypted": false,
+   "sha256": "c8428d224c91dafea8ce42366310a9b29ee9a4e8312b889c38487f303f454f27"
+  },
+  {
+   "week_start": "2026-12-08",
+   "week_end": "2026-12-14",
+   "file": "2026-12-14.csv",
+   "rows": 2141,
+   "bytes": 337089,
+   "encrypted": false,
+   "sha256": "96502b5ff10b4ed7db4aa5be003fda0755cca7291e96712f3c6cc4e5f04cae4d"
+  },
+  {
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "file": "2026-12-20.csv",
+   "rows": 1809,
+   "bytes": 285088,
+   "encrypted": false,
+   "sha256": "e4b7ccbe20af7ce0fb84d38e4da5e86976beddfd523ae7be88d2bd303f8eea76"
+  }
+ ]
+}

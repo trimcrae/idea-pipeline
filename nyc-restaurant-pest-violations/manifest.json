@@ -1,0 +1,99 @@
+{
+ "id": "nyc-restaurant-pest-violations",
+ "title": "NYC restaurants cited for rats, mice, roaches or flies this week",
+ "columns": [
+  "camis",
+  "restaurant",
+  "cuisine",
+  "building",
+  "street",
+  "borough",
+  "zip",
+  "phone",
+  "inspected",
+  "inspection_type",
+  "violation_code",
+  "violation",
+  "critical",
+  "action",
+  "score",
+  "grade"
+ ],
+ "generated_at": "2026-12-28T16:53:25+00:00",
+ "encrypted": false,
+ "latest": "2026-12-27.csv",
+ "weeks": [
+  {
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "file": "2026-11-08.csv",
+   "rows": 80,
+   "bytes": 28624,
+   "encrypted": false,
+   "sha256": "bac1199813a452973a90204fb2e52559b38ecab3aa09e06cff556ed99f655e50"
+  },
+  {
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "file": "2026-11-15.csv",
+   "rows": 89,
+   "bytes": 31626,
+   "encrypted": false,
+   "sha256": "f83eb40279c37be7d63bb484903822240b8883f46874a8cbb3f37a3ede4a45b9"
+  },
+  {
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "file": "2026-11-22.csv",
+   "rows": 154,
+   "bytes": 54260,
+   "encrypted": false,
+   "sha256": "ba07f9e760fbb9593d1eb9e233b4f6ee32ab9a0cce89dbbc481ac804681586d0"
+  },
+  {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "file": "2026-11-29.csv",
+   "rows": 92,
+   "bytes": 32172,
+   "encrypted": false,
+   "sha256": "ca960fc34d0f8248639a3f27c3cc882de6eff74429c2dab1feb763384dccda02"
+  },
+  {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "file": "2026-12-06.csv",
+   "rows": 100,
+   "bytes": 34713,
+   "encrypted": false,
+   "sha256": "e04de2fe32e56325034288ccbc6252d1b36de75bef038ff6543a972b320fcff2"
+  },
+  {
+   "week_start": "2026-12-08",
+   "week_end": "2026-12-14",
+   "file": "2026-12-14.csv",
+   "rows": 124,
+   "bytes": 42090,
+   "encrypted": false,
+   "sha256": "75eddb98e444b8ce38ba305b7a90f5d0babbc80d33dcb452704525b47f938793"
+  },
+  {
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "file": "2026-12-20.csv",
+   "rows": 123,
+   "bytes": 42180,
+   "encrypted": false,
+   "sha256": "ff2cae1a28bff533d902b014fb7437ce6ac5bf3940e88923ba3a67ebb199fbb2"
+  },
+  {
+   "week_start": "2026-12-21",
+   "week_end": "2026-12-27",
+   "file": "2026-12-27.csv",
+   "rows": 113,
+   "bytes": 36960,
+   "encrypted": false,
+   "sha256": "9b115000e81e20deea3a724ec143085a1b371248a585d672d85bdd439c9d1caa"
+  }
+ ]
+}

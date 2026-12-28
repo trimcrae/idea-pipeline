@@ -1,0 +1,95 @@
+{
+ "id": "texas-newly-issued-liquor-licenses",
+ "title": "TABC liquor licenses newly issued in Texas this week",
+ "columns": [
+  "license_id",
+  "issued",
+  "license_type",
+  "tier",
+  "status",
+  "trade_name",
+  "owner",
+  "address",
+  "city",
+  "zip",
+  "county",
+  "phone"
+ ],
+ "generated_at": "2026-12-28T16:53:34+00:00",
+ "encrypted": false,
+ "latest": "2026-12-27.csv",
+ "weeks": [
+  {
+   "week_start": "2026-11-02",
+   "week_end": "2026-11-08",
+   "file": "2026-11-08.csv",
+   "rows": 206,
+   "bytes": 24784,
+   "encrypted": false,
+   "sha256": "734aed99c1b8225fb984b3aada74770c7309590f76ca6bbe962731fdb5c525bc"
+  },
+  {
+   "week_start": "2026-11-09",
+   "week_end": "2026-11-15",
+   "file": "2026-11-15.csv",
+   "rows": 141,
+   "bytes": 17216,
+   "encrypted": false,
+   "sha256": "896d783c43bb6f593d6cd2d76454e6d55ebddf1d21690692aa22bd2d2fdb0066"
+  },
+  {
+   "week_start": "2026-11-16",
+   "week_end": "2026-11-22",
+   "file": "2026-11-22.csv",
+   "rows": 198,
+   "bytes": 23908,
+   "encrypted": false,
+   "sha256": "9af1b904f00afd993d5f551fcd753cd84b90599222387c1afe3dc8f4d0f344c9"
+  },
+  {
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-29",
+   "file": "2026-11-29.csv",
+   "rows": 86,
+   "bytes": 10504,
+   "encrypted": false,
+   "sha256": "401a334e0ae465f2007f7b78f7fbeeaee65ce49ab7397c75e06b28f0ef2bc59b"
+  },
+  {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "file": "2026-12-06.csv",
+   "rows": 188,
+   "bytes": 23201,
+   "encrypted": false,
+   "sha256": "d7fa44e37e81a4a953f7a4a0e9abf0d4f744638d82b2cc999f317ef0b5e5d920"
+  },
+  {
+   "week_start": "2026-12-08",
+   "week_end": "2026-12-14",
+   "file": "2026-12-14.csv",
+   "rows": 80,
+   "bytes": 9665,
+   "encrypted": false,
+   "sha256": "31f02d291ea162d8c733c02e2431e6de5dd0adad2f0010129321065e082b3e50"
+  },
+  {
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "file": "2026-12-20.csv",
+   "rows": 121,
+   "bytes": 14728,
+   "encrypted": false,
+   "sha256": "6ac8c565c63d860183b4e4f0c95c907ed22a69556fae28deaafeeede67139dd4"
+  },
+  {
+   "week_start": "2026-12-21",
+   "week_end": "2026-12-27",
+   "file": "2026-12-27.csv",
+   "rows": 85,
+   "bytes": 10555,
+   "encrypted": false,
+   "sha256": "d97ca2b6535a2c1f0ca956794940490afc6c976a6075c62b5d02bbf9e6dfebae"
+  }
+ ]
+}
